@@ -1,0 +1,29 @@
+{
+  "name": "trae-meter",
+  "version": "1.0.0",
+  "description": "Trae CN 页面内悬浮监控：实时显示 Agent 对话的 Context 使用率、Token 输出速度与 Token 用量",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "trae-meter": "scripts/token-meter.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sallaixu/TraeMeter.git"
+  },
+  "keywords": [
+    "trae",
+    "trae-cn",
+    "token",
+    "context-usage",
+    "monitor"
+  ],
+  "files": [
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ]
+}
